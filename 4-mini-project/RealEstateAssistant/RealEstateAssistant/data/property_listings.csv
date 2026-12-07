@@ -1,0 +1,101 @@
+listing_id,locality,bhk,area_sqft,price_lakhs,furnishing,amenities
+RE001,Sholinganallur,2,950,55.1,Unfurnished,
+RE002,Velachery,1,550,34.92,Full,Swimming Pool;Garden
+RE003,Adyar,2,1100,63.8,Unfurnished,Swimming Pool
+RE004,Tambaram,2,900,53.55,Full,Power Backup;Garden;Lift;Gym
+RE005,Porur,1,450,30.6,Unfurnished,Security
+RE006,Anna Nagar,1,450,34.42,Unfurnished,Power Backup;Lift;Garden
+RE007,Medavakkam,4,1650,110.55,Semi,Security;Garden
+RE008,Perungudi,4,1600,112.8,Full,Gym
+RE009,Guindy,1,450,38.7,Full,Security;Parking;Power Backup
+RE010,OMR,3,1200,107.4,Full,Swimming Pool;Garden;Security;Parking
+RE011,Sholinganallur,1,700,33.6,Unfurnished,Power Backup;Parking
+RE012,Velachery,2,1000,59.5,Unfurnished,Lift;Security;Garden;Swimming Pool
+RE013,Adyar,1,450,25.2,Unfurnished,Security
+RE014,Tambaram,1,800,45.2,Unfurnished,Power Backup;Security
+RE015,Porur,1,450,32.4,Full,Garden;Gym;Parking
+RE016,Anna Nagar,3,1250,81.88,Full,Parking
+RE017,Medavakkam,4,1500,111.0,Semi,Swimming Pool;Power Backup;Security
+RE018,Perungudi,4,1500,108.75,Full,Garden;Gym
+RE019,Guindy,3,1300,100.1,Unfurnished,Garden;Security;Lift;Parking
+RE020,OMR,1,550,42.62,Full,Garden;Gym
+RE021,Sholinganallur,3,1200,61.2,Semi,Garden;Power Backup;Gym
+RE022,Velachery,4,1650,80.03,Unfurnished,Parking
+RE023,Adyar,1,600,34.8,Full,Security;Swimming Pool
+RE024,Tambaram,2,800,58.0,Full,Security;Parking
+RE025,Porur,1,750,55.5,Unfurnished,Garden
+RE026,Anna Nagar,2,1050,70.88,Full,Security
+RE027,Medavakkam,1,650,48.1,Semi,Swimming Pool;Security
+RE028,Perungudi,4,1850,147.07,Semi,Swimming Pool;Lift;Security
+RE029,Guindy,4,1500,121.5,Semi,Power Backup
+RE030,OMR,1,650,52.98,Unfurnished,Gym;Power Backup;Security
+RE031,Sholinganallur,3,1450,65.25,Unfurnished,Power Backup;Gym;Garden
+RE032,Velachery,3,1200,58.2,Unfurnished,Power Backup
+RE033,Adyar,1,450,24.3,Full,Swimming Pool;Power Backup;Parking;Lift
+RE034,Tambaram,1,800,54.0,Semi,Power Backup;Garden
+RE035,Porur,3,1350,83.7,Unfurnished,Swimming Pool;Parking;Lift;Garden
+RE036,Anna Nagar,2,1000,66.5,Unfurnished,Lift
+RE037,Medavakkam,2,1050,73.5,Semi,Security
+RE038,Perungudi,4,1550,129.43,Semi,Gym;Swimming Pool;Garden
+RE039,Guindy,4,1850,146.15,Full,Lift
+RE040,OMR,1,600,49.5,Full,Lift
+RE041,Sholinganallur,2,1150,55.2,Full,Security;Garden;Swimming Pool
+RE042,Velachery,4,1650,93.22,Full,Swimming Pool
+RE043,Adyar,2,1100,67.1,Semi,Garden
+RE044,Tambaram,1,650,38.67,Unfurnished,Swimming Pool;Garden;Security
+RE045,Porur,3,1400,82.6,Unfurnished,Swimming Pool;Garden;Parking
+RE046,Anna Nagar,1,700,47.25,Unfurnished,Lift;Gym;Security
+RE047,Medavakkam,2,800,65.6,Semi,Security;Parking;Gym;Swimming Pool
+RE048,Perungudi,2,1150,97.17,Full,Security;Power Backup
+RE049,Guindy,1,750,63.75,Semi,Swimming Pool
+RE050,OMR,3,1450,123.97,Semi,Security;Gym;Parking;Garden
+RE051,Sholinganallur,3,1250,65.0,Full,Lift;Security
+RE052,Velachery,1,700,45.85,Semi,Gym
+RE053,Adyar,3,1400,86.8,Unfurnished,Garden;Lift;Swimming Pool;Power Backup
+RE054,Tambaram,3,1450,102.22,Semi,Swimming Pool;Power Backup;Security
+RE055,Porur,3,1450,97.15,Semi,Lift;Swimming Pool;Power Backup;Parking
+RE056,Anna Nagar,3,1450,102.22,Unfurnished,Power Backup;Swimming Pool
+RE057,Medavakkam,2,950,76.95,Unfurnished,Parking;Power Backup
+RE058,Perungudi,3,1250,94.38,Semi,Power Backup;Parking;Garden
+RE059,Guindy,3,1300,115.7,Semi,Swimming Pool;Gym;Security;Parking
+RE060,OMR,4,1650,127.88,Unfurnished,Swimming Pool
+RE061,Sholinganallur,3,1400,71.4,Semi,Garden;Security;Lift;Parking
+RE062,Velachery,1,500,29.25,Semi,Garden
+RE063,Adyar,1,650,33.8,Unfurnished,Parking;Lift;Garden
+RE064,Tambaram,3,1350,93.83,Semi,Lift;Power Backup;Swimming Pool;Gym
+RE065,Porur,3,1350,99.9,Unfurnished,Security
+RE066,Anna Nagar,3,1200,77.4,Semi,Parking
+RE067,Medavakkam,1,750,54.75,Semi,Security
+RE068,Perungudi,4,1550,127.88,Full,Garden;Lift
+RE069,Guindy,4,1550,127.1,Unfurnished,Parking;Power Backup
+RE070,OMR,1,450,38.48,Full,Security;Swimming Pool
+RE071,Sholinganallur,3,1350,60.75,Full,Parking;Security
+RE072,Velachery,3,1500,98.25,Full,Security;Gym
+RE073,Adyar,3,1250,67.5,Unfurnished,Swimming Pool
+RE074,Tambaram,1,750,41.62,Full,Lift;Gym;Power Backup;Security
+RE075,Porur,1,750,51.0,Full,Security;Lift;Power Backup;Parking
+RE076,Anna Nagar,3,1150,83.38,Semi,Garden;Lift;Gym;Security
+RE077,Medavakkam,1,650,52.65,Unfurnished,Gym;Swimming Pool;Parking
+RE078,Perungudi,2,900,63.45,Unfurnished,Lift
+RE079,Guindy,4,1600,123.2,Unfurnished,Swimming Pool;Security
+RE080,OMR,3,1350,105.97,Unfurnished,Lift;Security
+RE081,Sholinganallur,4,1650,90.75,Full,Power Backup;Lift
+RE082,Velachery,2,1100,69.85,Unfurnished,Parking;Swimming Pool;Garden
+RE083,Adyar,3,1200,63.6,Full,Lift;Security;Gym;Parking
+RE084,Tambaram,3,1200,83.4,Semi,Lift;Parking
+RE085,Porur,1,550,37.4,Full,Lift;Parking;Security;Power Backup
+RE086,Anna Nagar,4,1700,131.75,Full,Lift;Security;Swimming Pool;Garden
+RE087,Medavakkam,2,1000,76.0,Semi,Power Backup;Parking
+RE088,Perungudi,1,550,46.48,Unfurnished,Swimming Pool;Garden;Security
+RE089,Guindy,2,1000,75.0,Semi,Gym
+RE090,OMR,1,600,46.5,Semi,Garden;Security;Swimming Pool;Parking
+RE091,Sholinganallur,4,1850,111.0,Unfurnished,Power Backup;Garden;Gym
+RE092,Velachery,3,1350,84.38,Unfurnished,Power Backup;Gym
+RE093,Adyar,4,1600,91.2,Semi,Gym
+RE094,Tambaram,2,850,49.73,Full,Garden;Power Backup
+RE095,Porur,4,1750,131.25,Semi,Swimming Pool;Security
+RE096,Anna Nagar,2,1050,66.67,Full,Security;Garden
+RE097,Medavakkam,1,800,56.8,Semi,Gym;Lift;Power Backup;Garden
+RE098,Perungudi,3,1350,104.62,Full,Parking;Garden;Security
+RE099,Guindy,4,1650,130.35,Semi,Security
+RE100,OMR,4,1650,132.82,Unfurnished,Gym;Security;Power Backup

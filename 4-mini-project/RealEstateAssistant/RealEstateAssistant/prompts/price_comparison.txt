@@ -1,0 +1,1 @@
+Given precomputed price statistics, select an explanation style: return exactly {"style":"simple"} or {"style":"detailed"}. Prefer detailed when the difference is material. The application renders the actual comparison using the supplied numbers. Do not calculate or invent values, predict returns, or make valuation claims.
