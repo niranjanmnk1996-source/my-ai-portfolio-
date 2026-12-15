@@ -1,5 +1,5 @@
-# EstateLens — individual AI mini-project
+## Live Deployment
 
-[Implementation, prompts, data and setup](RealEstateAssistant/RealEstateAssistant/README.md) | [Test log](RealEstateAssistant/RealEstateAssistant/test-log.md) | [Sample inputs and outputs](sample-evidence.md)
+The Real Estate Assistant is deployed using Streamlit Community Cloud.
 
-Live API comparison remains pending; core logic can be tested locally.
+**Live Application:** [Launch Real Estate Assistant](https://dwj4ezezpsxv2r3fjydyk4.streamlit.app/)
