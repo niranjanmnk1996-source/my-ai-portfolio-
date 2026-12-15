@@ -1,1 +1,0 @@
-Return JSON with style (direct, warm, formal) and amenities (array) for a property description. Use only the listed amenities.
