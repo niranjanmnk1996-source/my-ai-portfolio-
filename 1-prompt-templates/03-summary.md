@@ -1,38 +1,44 @@
-# Document summarization
+# Prompt 03 — Document Summarization
 
-**Evidence status:** New ChatGPT-assisted paired demonstration prepared for student review, not a claim of earlier independent experiments. Both sample answers were generated for this document; they were not separate API calls. Scores are checklist counts on the displayed text, not model benchmarks.
+## Objective
 
-## Same input for both prompts
+Generate an accurate and well-structured summary of project information without introducing unsupported facts.
+
+## Experiment Details
+
+- AI tool: ChatGPT
+- Date: 17 December 2026
+- Method: Two separate prompt tests using identical input.
+
+## Input
+
 EstateLens uses 100 synthetic listings. Python validates and filters data; Groq interprets requests. 15 automated core tests passed. Live API re-testing is pending.
 
-## Weak prompt
-```text
+## Weak Prompt
+
 Summarize this.
-```
-## Sample output (before)
-```text
-EstateLens helps users find properties using AI and Python.
-```
-## Improved prompt
-```text
+
+## Actual Output — Before
+
+EstateLens is an AI-powered property search assistant that uses 100 synthetic listings, Python for data validation and filtering, and Groq for interpreting user requests. All 15 automated core tests passed, while live API re-testing remains pending.
+
+## Improved Prompt
+
 Summarize in three bullets covering dataset, workflow, and testing. Explicitly distinguish core testing from pending live API checks.
-```
-## Sample output (after)
-```text
-- Dataset: 100 synthetic listings.
-- Workflow: Groq interprets requests; Python validates and filters data.
-- Testing: 15 core tests passed; live API re-testing is pending.
-```
-## Measured result (1 = criterion met)
+
+## Actual Output — After
+
+- **Dataset:** EstateLens uses 100 synthetic property listings.
+- **Workflow:** Groq interprets user requests, while Python validates and filters the data.
+- **Testing:** All 15 automated core tests passed; live API re-testing is still pending.
+
+## Measured Results
+
 | Criterion | Before | After |
 |---|---:|---:|
-| Synthetic dataset identified | 0 | 1 |
-| Dataset size | 0 | 1 |
-| Workflow roles | 0 | 1 |
-| Core test count | 0 | 1 |
-| Pending live checks | 0 | 1 |
-
-Total: **0/5 → 5/5**. These scores apply only to the sample answers above.
-
-## Student verification
-Run both prompts independently on the same input, save the actual outputs, and revise the scores if different. Confirm that you understand the improvement.
+| Synthetic dataset identified | 1 | 1 |
+| Dataset size | 1 | 1 |
+| Workflow roles | 1 | 1 |
+| Core test count | 1 | 1 |
+| Pending live checks | 1 | 1 |
+| Total
