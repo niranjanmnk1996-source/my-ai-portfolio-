@@ -12,7 +12,7 @@ st.title('🏡 EstateLens | Real Estate Listing Assistant')
 st.caption('Find your next property • Compare local prices • Create fact-only listing descriptions')
 try: key=st.secrets.get('GROQ_API_KEY') or os.getenv('GROQ_API_KEY')
 except Exception: key=os.getenv('GROQ_API_KEY')
-model=os.getenv('GROQ_MODEL','llama-3.3-70b-versatile')
+model=os.getenv('GROQ_MODEL','openai/gpt-oss-120b')
 def ai(prompt,payload):
     if not key: raise ValueError('Add GROQ_API_KEY to .env or Streamlit Secrets to enable AI.')
     response=Groq(api_key=key,timeout=25,max_retries=1).chat.completions.create(model=model,messages=[{'role':'system','content':(ROOT/'prompts'/prompt).read_text()},{'role':'user','content':json.dumps(payload,default=str)}],temperature=0,response_format={'type':'json_object'})
